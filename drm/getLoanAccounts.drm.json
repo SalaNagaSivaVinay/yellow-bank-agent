@@ -1,0 +1,16 @@
+{
+  "type": "cards",
+  "cards": [
+    {
+      "title": "Loan Account {{loanAccountId}}",
+      "subtitle": "{{loanType}} | {{tenure}}",
+      "buttons": [
+        {
+          "type": "select",
+          "label": "Select",
+          "message": "{{loanAccountId}}"
+        }
+      ]
+    }
+  ]
+}

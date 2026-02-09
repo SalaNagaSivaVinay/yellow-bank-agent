@@ -1,0 +1,16 @@
+{
+  "type": "quickReplies",
+  "content": [
+    "Tenure: {{tenure}}",
+    "Interest Rate: {{interest_rate}}",
+    "Principal Pending: {{principal_pending}}",
+    "Interest Pending: {{interest_pending}}",
+    "Nominee: {{nominee}}"
+  ],
+  "buttons": [
+    {
+      "label": "Rate our chat",
+      "action": "CSAT_AGENT"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "loanAccounts": [
+    {
+      "loanAccountId": "LN-349283",
+      "loanType": "Home Loan",
+      "tenure": "20 Years",
+      "internalCode": "X98",
+      "auditDate": "2024-10-10",
+      "branchCode": "BR001"
+    }
+  ]
+}
